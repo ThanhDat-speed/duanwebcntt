@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập tài khoản - LAPZ</title>
+    <!-- Liên kết với CSS chung -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Liên kết với CSS riêng cho trang xác thực (đăng ký/đăng nhập) -->
+    <link rel="stylesheet" href="assets/css/auth_style.css">
+    <!-- Tải Font Awesome cho các icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Tải font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Thanh thông báo khuyến mãi trên cùng -->
+    <div class="top-promo-bar">
+        <div class="container flex justify-center items-center h-full"> <!-- Changed to justify-center -->
+            <p>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</p>
+            <div class="flex items-center gap-4 ml-auto"> <!-- Added ml-auto to push Shop Now and Language to right -->
+                <a href="#" class="shop-now-btn">Shop Now</a>
+                <div class="language-selector">
+                    <span>English</span>
+                    <i class="fas fa-chevron-down text-sm ml-1"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container flex justify-between items-center py-4">
+            <div class="header-left flex items-center gap-6">
+                <div class="logo">
+                    <a href="index.html">LAPZ</a>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list flex gap-4">
+                        <li><a href="index.html" class="nav-link active">Trang chủ</a></li>
+                        <li><a href="#" class="nav-link">Sản phẩm</a></li>
+                        <li><a href="#" class="nav-link">Liên hệ</a></li>
+                        <li><a href="#" class="nav-link">Về chúng tôi</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right flex items-center gap-4">
+                <div class="search-box-wrapper">
+                    <input type="text" placeholder="Bạn tìm gì hôm nay?" class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+                <a href="#"><i class="fas fa-heart text-xl"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart text-xl"></i></a>
+                <a href="login.html" class="login-btn">Đăng nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content for Authentication Page -->
+    <main class="auth-page-content">
+        <div class="auth-container">
+            <div class="auth-image">
+              
+                <img src="assets/img/signuppic.png" alt="Trang trí đăng nhập" class="responsive-auth-image">
+            </div>
+            <div class="auth-form-wrapper">
+                <h2 class="auth-title">Đăng nhập vào LAPZ</h2> <!-- Changed "Demo" to "LAPZ" -->
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="login_email_phone" class="sr-only">Email hoặc Số điện thoại</label>
+                        <input type="text" id="login_email_phone" name="email_phone" placeholder="Email hoặc Số điện thoại" required>
+                    </div>
+                    <div class="form-group password-group">
+                        <label for="login_password" class="sr-only">Mật khẩu</label>
+                        <input type="password" id="login_password" name="password" placeholder="Mật khẩu" required>
+                        <span class="toggle-password"><i class="fas fa-eye"></i></span>
+                    </div>
+                    <div class="forgot-password-link">
+                        <a href="#">Quên mật khẩu?</a>
+                    </div>
+                    <button type="submit" class="btn btn-login">Đăng nhập</button>
+                </form>
+
+                <div class="or-separator">
+                    <span>Hoặc đăng nhập với</span>
+                </div>
+
+                <button type="button" class="btn btn-google-login">
+                    <i class="fab fa-google"></i> Đăng nhập với Google
+                </button>
+
+                <div class="signup-link">
+                    Bạn chưa có tài khoản? <a href="signup.html">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom Modal for Alerts -->
+    <div id="custom-modal" class="custom-modal">
+        <div class="custom-modal-content">
+            <p id="modal-message"></p>
+            <button class="modal-close-btn">Đóng</button>
+        </div>
+    </div>
+
+    <!-- Footer Section (Updated to match index.html footer image) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col company-info-col">
+                    <h3>LAPZ</h3>
+                    <p class="subscribe-text">Subscribe</p>
+                    <p class="subscribe-description">Nhận các cập nhật qua email về của hàng mới nhất của chúng tôi và các ưu đãi đặc biệt.</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Nhập email của bạn" class="subscribe-input">
+                        <button class="subscribe-button"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+
+                <div class="footer-col support-col">
+                    <h3>Hỗ trợ</h3>
+                    <ul class="footer-links">
+                        <li>28 Võ Oanh, Nguyễn Gia Trí, Bình Thạnh, TPHCM</li>
+                        <li><a href="mailto:lapz@gmail.com">lapz@gmail.com</a></li>
+                        <li>0123456789</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col account-col">
+                    <h3>Tài khoản</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Tài khoản của tôi</a></li>
+                        <li><a href="login.html">Đăng nhập / Đăng ký</a></li>
+                        <li><a href="#">Giỏ hàng</a></li>
+                        <li><a href="#">Danh sách yêu thích</a></li>
+                        <li><a href="#">Cửa hàng</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col quick-link-col">
+                    <h3>Liên kết nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col download-app-col">
+                    <h3>Tải ứng dụng</h3>
+                    <div class="app-buttons-social">
+                        <div class="app-buttons">
+                            <a href="#"><img src="https://placehold.co/120x40/000000/FFFFFF?text=Google+Play" alt="Google Play"></a>
+                            <a href="#"><img src="https://placehold.co/120x40/000000/FFFFFF?text=App+Store" alt="App Store"></a>
+                        </div>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Cửa hàng Laptop & Phụ kiện LAPZ. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Liên kết với JavaScript để xử lý form -->
+    <script src="assets/js/login_script.js"></script>
+</body>
+</html>
